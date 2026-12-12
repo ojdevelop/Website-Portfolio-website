@@ -1,0 +1,191 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#151518">
+    <meta name="description" content="OjdevTech designs and builds thoughtful websites, web applications and cross-platform mobile products from idea to launch.">
+    <meta property="og:title" content="OjdevTech — Digital Products, Websites &amp; Apps">
+    <meta property="og:description" content="Thoughtful digital products, designed with care and built to work in the real world.">
+    <meta property="og:type" content="website">
+    <title>OjdevTech — Digital Products, Websites &amp; Apps</title>
+    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&family=Roboto+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <script src="app.js" defer></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="wordmark" href="#home" aria-label="Go to home">OjdevTech<span>._</span></a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="main-nav" aria-label="Open navigation menu">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="main-nav" id="main-nav" aria-label="Main navigation">
+        <a data-home-anchor="expertise" href="#expertise"><span class="slashes">//</span> expertise<sup>01</sup></a>
+        <a data-home-anchor="work" href="#work"><span class="slashes">//</span> work<sup>02</sup></a>
+        <a data-home-anchor="process" href="#process"><span class="slashes">//</span> approach<sup>03</sup></a>
+        <a data-home-anchor="services" href="#services"><span class="slashes">//</span> services<sup>04</sup></a>
+        <a data-home-anchor="contact" href="#contact"><span class="slashes">//</span> contact<sup>05</sup></a>
+      </nav>
+      <div class="header-right">AVAILABLE FOR SELECT PROJECTS</div>
+    </header>
+
+    <main id="home-view">
+      <section class="hero" id="home">
+        <div class="hero-glow" aria-hidden="true"></div>
+        <div class="hero-inner">
+          <p class="hero-kicker">OJDEVTECH / DIGITAL PRODUCT STUDIO</p>
+          <h1>OjdevTech</h1>
+          <p class="hero-title">Digital products designed with care. Built to work in the real world.</p>
+          <div class="hero-actions">
+            <a class="button" href="#work">Explore selected work <span aria-hidden="true">↗</span></a>
+            <a class="hero-contact-link" href="#contact">Start a conversation <span aria-hidden="true">→</span></a>
+          </div>
+          <div class="hero-disciplines">
+            <span>IDEA TO LAUNCH</span>
+            <div><span>STRATEGY</span><i></i><span>DESIGN</span><i></i><span>ENGINEERING</span></div>
+          </div>
+        </div>
+        <a class="scroll-cue" href="#expertise"><span>SCROLL TO EXPLORE</span><span class="down-arrow" aria-hidden="true">↓</span></a>
+        <span class="hero-side">01 — 05</span>
+      </section>
+
+      <section class="expertise section-wrap" id="expertise">
+        <p class="section-eyebrow"><span class="line"></span>01 / WHAT I DO</p>
+        <h2 class="center-title">Thoughtful digital craft<span class="period">.</span></h2>
+        <p class="expertise-intro">From the first sketch to the final launch, every detail should make the experience clearer, faster and easier to use.</p>
+        <div class="expertise-grid">
+          <article class="skill-card pink">
+            <div class="skill-heading"><span class="skill-icon" aria-hidden="true">&lt;/&gt;</span><h3>Software<br>Development</h3></div>
+            <p class="skill-description">Useful, dependable software shaped around real needs, with a clear foundation that stays maintainable as the product grows.</p>
+          </article>
+          <article class="skill-card blue">
+            <div class="skill-heading"><span class="skill-icon" aria-hidden="true">◈</span><h3>Frontend Dev<br>React, Next.js</h3></div>
+            <p class="skill-description">Responsive, accessible interfaces that guide people naturally and feel at home on every screen.</p>
+          </article>
+          <article class="skill-card orange">
+            <div class="skill-heading"><span class="skill-icon" aria-hidden="true">✳</span><h3>App Dev<br>Android, iOS</h3></div>
+            <p class="skill-description">Cross-platform mobile experiences designed around the moments and tasks that matter to people on the move.</p>
+          </article>
+        </div>
+        <p class="expertise-principle">Good technology should make the next step feel clear.</p>
+      </section>
+
+      <section class="work section-wrap" id="work">
+        <p class="section-eyebrow"><span class="line"></span>02 / SELECTED WORK</p>
+        <div class="work-intro">
+          <div class="work-copy">
+            <h2>My<br>Work<span class="period">.</span></h2>
+            <p>Explore a selection of web and mobile projects spanning travel, technology, hospitality and digital platforms.</p>
+            <p class="source-note">Presented as visual references from the OjdevTech archive, these projects highlight ideas in interface design and product experience.</p>
+          </div>
+          <div class="feature-project">
+            <video class="feature-video" autoplay muted loop playsinline poster="assets/portfolio/tryotel-app.jpg" aria-label="Tryotel app preview">
+              <source src="assets/portfolio/tryotel-feature.webm" type="video/webm">
+            </video>
+            <div class="feature-label">
+              <span class="feature-arrow" aria-hidden="true">↗</span>
+              <p>Featured reference project</p>
+              <h3>Tryotel App</h3>
+              <a class="button" href="?project=tryotel-cross-platform-travel-app">Explore case study <span aria-hidden="true">↗</span></a>
+            </div>
+          </div>
+        </div>
+        <div class="filter-bar" role="group" aria-label="Filter projects">
+          <span>Filter by</span>
+          <button type="button" class="active" data-filter="all" aria-pressed="true">All<sup>09</sup></button>
+          <button type="button" data-filter="web">/ Web Development<sup>08</sup></button>
+          <button type="button" data-filter="mobile">/ Mobile App<sup>01</sup></button>
+        </div>
+        <div class="project-grid" id="project-grid"></div>
+      </section>
+
+      <section class="process section-wrap" id="process">
+        <p class="section-eyebrow"><span class="line"></span>03 / A CLEAR WAY FORWARD</p>
+        <div class="process-intro">
+          <h2>From first conversation<br>to launch<span class="period">.</span></h2>
+          <p>A strong result starts with understanding the problem. The process stays collaborative, focused and flexible as the details take shape.</p>
+        </div>
+        <div class="process-grid">
+          <article class="process-card">
+            <span class="process-number">01</span>
+            <h3>Discover</h3>
+            <p>Clarify the goals, audience and constraints. Agree on what matters most before deciding what to build.</p>
+          </article>
+          <article class="process-card">
+            <span class="process-number">02</span>
+            <h3>Shape</h3>
+            <p>Map the key journeys and establish a clear visual direction, so the experience makes sense before development begins.</p>
+          </article>
+          <article class="process-card">
+            <span class="process-number">03</span>
+            <h3>Build</h3>
+            <p>Turn the plan into a responsive product with thoughtful details, accessible interactions and regular feedback.</p>
+          </article>
+          <article class="process-card">
+            <span class="process-number">04</span>
+            <h3>Launch &amp; grow</h3>
+            <p>Test the experience, prepare for launch and identify practical next steps for what comes after release.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="services section-wrap" id="services">
+        <p class="section-eyebrow"><span class="line"></span>04 / WHAT WE CAN BUILD</p>
+        <div class="services-intro">
+          <div>
+            <h2>The right digital solution for your next step<span class="period">.</span></h2>
+          </div>
+          <p>Whether you are starting fresh or improving an existing product, bring design and development together around the problem to solve.</p>
+        </div>
+        <div class="services-grid">
+          <article class="service-card">
+            <span class="service-index">01 / PRESENCE</span>
+            <h3>Websites that make a clear impression.</h3>
+            <p>Distinctive, responsive websites that explain what you do, build trust and help visitors take the next step.</p>
+            <span class="service-mark" aria-hidden="true">↗</span>
+          </article>
+          <article class="service-card">
+            <span class="service-index">02 / PRODUCT</span>
+            <h3>Web products that feel effortless.</h3>
+            <p>Focused interfaces and front-end foundations that make digital tools easier to understand and use.</p>
+            <span class="service-mark" aria-hidden="true">⌘</span>
+          </article>
+          <article class="service-card">
+            <span class="service-index">03 / MOBILE</span>
+            <h3>Mobile experiences made for people.</h3>
+            <p>Cross-platform apps with considered navigation, useful interactions and a consistent feel across devices.</p>
+            <span class="service-mark" aria-hidden="true">◈</span>
+          </article>
+        </div>
+      </section>
+
+      <section class="contact section-wrap" id="contact">
+        <span class="contact-mark" aria-hidden="true">OJ</span>
+        <p class="section-eyebrow"><span class="line"></span>05 / START A CONVERSATION</p>
+        <div class="contact-inner">
+          <div>
+            <p class="contact-kicker">HAVE A GOOD IDEA?</p>
+            <h2>Let's make it<br>real<span class="period">.</span></h2>
+          </div>
+          <div class="contact-copy">
+            <p>Share what you are building, what you would like to improve, or where you are getting stuck. We can talk through the goals and find a sensible next step.</p>
+            <div class="socials">
+              <a href="https://github.com/ojdevelop" target="_blank" rel="noreferrer">GitHub <span aria-hidden="true">↗</span></a>
+              <a href="https://discord.com/users/1473290614446620745" target="_blank" rel="noreferrer">Discord <span aria-hidden="true">↗</span></a>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <main id="detail-view" class="detail-page" hidden></main>
+    <footer class="site-footer section-wrap">
+      <a class="wordmark" href="#home">OjdevTech<span>._</span></a>
+      <p>© 2026 OjdevTech. Built with care.</p>
+      <a class="back-top" href="#home">BACK TO TOP <span aria-hidden="true">↗</span></a>
+    </footer>
+  </body>
+</html>
